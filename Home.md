@@ -9,6 +9,7 @@ As the Markdown editor lacks an apparent "Table" button, we have to construct it
 ***
 
 ## Heading 2: Tables & Formatting
+<!--Strictly following Jordan's example:-->
 |col1|col2|col3|
 ---|---|---
 |alpha|bravo|charlie|
@@ -16,13 +17,15 @@ As the Markdown editor lacks an apparent "Table" button, we have to construct it
 |long name 1|long name 2|long name 3|
 |:-|-|-:|
 |data1|data2|data3|
+<!--This is probably worse for readability but sucks less in any other practical sense.-->
 
 Example: 
-|Info type|Desc.|
+<!-- Note in this case that no outside pipes are used yet the table is drawn correctly. This'll do for banging out text, but is probably worse for readability. -->
+Info type|Desc.
 -|-
-|Concept|"What is this?"|
-|Task|"How do I do this?"|
-|Reference|Add'l info, such as table of ref. vals.|
+Concept|"What is this?"
+Task|"How do I do this?"
+Reference|Add'l info, such as table of ref. vals.
 
 ***
 
