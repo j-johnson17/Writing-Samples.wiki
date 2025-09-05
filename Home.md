@@ -6,8 +6,6 @@ Here is the body of a first paragraph.
 
 As the Markdown editor lacks an apparent "Table" button, we have to construct it using specific syntax. 
 
-***
-
 ## Heading 2: Tables & Formatting
 <!--Strictly following Jordan's example:-->
 |col1|col2|col3|
@@ -18,6 +16,8 @@ As the Markdown editor lacks an apparent "Table" button, we have to construct it
 |:-|:-:|-:|
 |data1|data2|data3|
 <!--This is probably worse for readability but sucks less in any other practical sense.-->
+
+***
 
 Example: 
 <!-- Note in this case that no outside pipes are used yet the table is drawn correctly. This'll do for banging out text, but is probably worse for readability. -->
@@ -30,8 +30,6 @@ Reference|Add'l info, such as table of ref. vals.
 ***
 
 ### Heading 3
-
-***
 
 #### Heading 4
 
