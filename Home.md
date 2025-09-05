@@ -30,6 +30,18 @@ Reference|Add'l info, such as table of ref. vals.
 ***
 
 ### Heading 3
+From the [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet Adam P's Markdown Cheatsheet), we can learn a couple tools not yet presented in Jordan's lessons. 
+```python
+# We can use the syntax ``` followed by the name of a programming language (or nothing) to open a code block. 
+# If supported, our Markdown will have syntax highlighting matching the given language. 
+# We close this with another ``` after the code. 
+
+greeting = "Hello world!"
+print greeting
+
+testSum = 1 + 1 + 2 + 3 + 5 + 8 + 13
+print testSum
+```
 
 #### Heading 4
 
