@@ -15,7 +15,7 @@ As the Markdown editor lacks an apparent "Table" button, we have to construct it
 |alpha|bravo|charlie|
 
 |long name 1|long name 2|long name 3|
-|:-|-|-:|
+|:-|:-:|-:|
 |data1|data2|data3|
 <!--This is probably worse for readability but sucks less in any other practical sense.-->
 
