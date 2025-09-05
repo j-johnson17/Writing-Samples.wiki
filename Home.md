@@ -21,8 +21,8 @@ As the Markdown editor lacks an apparent "Table" button, we have to construct it
 
 Example: 
 <!-- Note in this case that no outside pipes are used yet the table is drawn correctly. This'll do for banging out text, but is probably worse for readability. -->
-Info type|Desc.
--|-
+Info type|Description
+-|-:
 Concept|"What is this?"
 Task|"How do I do this?"
 Reference|Add'l info, such as table of ref. vals.
