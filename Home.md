@@ -1,4 +1,8 @@
-# Heading 1
+# Table of Contents
+1. [Topic Title 1](#Topic-1)
+2. [Topic subtitle 2](#topic-2-tables--formatting)
+
+# Topic 1
 Here is the body of a first paragraph. 
 
 <!-- HTML-style comment -->
@@ -6,7 +10,9 @@ Here is the body of a first paragraph.
 
 As the Markdown editor lacks an apparent "Table" button, we have to construct it using specific syntax. 
 
-## Heading 2: Tables & Formatting
+[Back to top](#top)
+
+## Topic 2: Tables & Formatting
 <!--Strictly following Jordan's example:-->
 |col1|col2|col3|
 ---|---|---
@@ -28,6 +34,7 @@ Task|"How do I do this?"
 Reference|Add'l info, such as table of ref. vals.
 
 ***
+[Back to top](#top)
 
 ### Heading 3
 From the [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet "Adam P's Markdown Cheatsheet"), we can learn a couple tools not yet presented in Jordan's lessons. 
@@ -42,7 +49,10 @@ print greeting
 testSum = 1 + 1 + 2 + 3 + 5 + 8 + 13
 print testSum
 ```
+[Back to top](#top)
 
 #### Heading 4
 
 Welcome to the Writing-Samples wiki!
+
+[Back to top](#top)
