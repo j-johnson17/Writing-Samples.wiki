@@ -2,7 +2,7 @@
 Here is the body of a first paragraph. 
 
 <!-- HTML-style comment -->
-[comment]: # (JavaScript-style comment)
+[Alternate comment style]: # (This could also have text, as this entire line is a "malformed Markdown reference link" per Google AI search.)
 
 As the Markdown editor lacks an apparent "Table" button, we have to construct it using specific syntax. 
 
