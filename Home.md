@@ -55,8 +55,6 @@ print testSum
 
 Welcome to the Writing-Samples wiki!
 
-<a href="https://www.youtube.com/watch?v=STTP6olkZ7k" target="_blank"><img src="https://img.youtube.com/v1/STTP6olkZ7k/0.jpg" 
-alt="test alt text" width="240" height="180" border="10" /></a>
-
+[![YouTube link test](http://img.youtube.com/vi/Q6MemVxEquE/0.jpg)](http://www.youtube.com/watch/Q6MemVxEquE)
 
 [Back to top](#top)
