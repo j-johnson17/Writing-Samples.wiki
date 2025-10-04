@@ -49,6 +49,8 @@ print greeting
 testSum = 1 + 1 + 2 + 3 + 5 + 8 + 13
 print testSum
 ```
+[Jump to footer?](#bottom)
+
 [Back to top](#top)
 
 #### Heading 4
@@ -58,3 +60,6 @@ Welcome to the Writing-Samples wiki!
 [![YouTube link test](http://img.youtube.com/vi/Q6MemVxEquE/0.jpg)](http://www.youtube.com/watch/Q6MemVxEquE)
 
 [Back to top](#top)
+
+
+<a id="bottom"></a>
