@@ -51,11 +51,21 @@ print testSum
 ```
 [Jump to footer?](#bottom)
 
+<!--Some LaTeX which GitHub can support via MathJax-->
+$$
+T_{n} = \frac{n(n+1)}{2}
+\\\\
+\sum_{k=0}^{\infty} x^k
+$$
+
 [Back to top](#top)
 
 #### Heading 4
 
-Welcome to the Writing-Samples wiki!
+Sample text followed by two spaces!  
+[![YouTube link test](http://img.youtube.com/vi/Q6MemVxEquE/0.jpg)](http://www.youtube.com/watch/Q6MemVxEquE)
+
+Sample text followed by two newlines!
 
 [![YouTube link test](http://img.youtube.com/vi/Q6MemVxEquE/0.jpg)](http://www.youtube.com/watch/Q6MemVxEquE)
 
