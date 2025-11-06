@@ -1,75 +1,39 @@
-# Table of Contents
-1. [Topic Title 1](#Topic-1)
-2. [Topic subtitle 2](#topic-2-tables--formatting)
+# Preface
 
-# Topic 1
-Here is the body of a first paragraph. 
+Viewed as VR title, Skyrim becomes one of the most complete VR experiences available several years after its release. It features a richer world, characters, and stories than many VR titles. 
 
-<!-- HTML-style comment -->
-[Alternate comment style]: # (This could also have text, as this entire line is a "malformed Markdown reference link" per Google AI search.)
+From _HowLongToBeat_: 
 
-As the Markdown editor lacks an apparent "Table" button, we have to construct it using specific syntax. 
+| Average playthrough duration (hours) | Skyrim VR | Blade & Sorcery | BONEWORKS | Five Nights At Freddy's: Help Wanted | The Forest | Half-Life: Alyx | Into the Radius VR | No Man's Sky | Resident Evil 4 VR (Meta) | Subnautica |
+| ------------------------------------ | --------- | --------------- | --------- | ------------------------------------ | ---------- | --------------- | ------------------ | ------------ | ------------------------- | ---------- |
+| Main story                           | 21.5      | 10              | 10.5      | 12                                   | 16         | 12              | 22                 | 31.5         | 12                        | 30         |
+| Main + extra                         | 81        | 27.5            | 15        | 12                                   | 28.5       | 14.5            | 34.5               | 76           | 13.5                      | 42.5       |
+| All content                          | 180       | 83.5            | 38.5      | 16                                   | 59         | 19              | 59.5               | 156          | 14.5                      | 52.5       |
 
-[Back to top](#top)
+However, the base game no longer receives official support from its developers and has several issues which must be addressed using community mods. Unfortunately, many Skyrim mod authors do not support the VR version of the game. While this limits the selection of VR-supported mods, there are several notable active mod developers dedicated to supporting VR. 
 
-## Topic 2: Tables & Formatting
-<!--Strictly following Jordan's example:-->
-|col1|col2|col3|
----|---|---
-|alpha|bravo|charlie|
+This guide is intended to help users unfamiliar with installation and setup of mods for Skyrim VR so that the game has the essentials for users to start playing or use as a basis for adding other mods. 
 
-|long name 1|long name 2|long name 3|
-|:-|:-:|-:|
-|data1|data2|data3|
-<!--This is probably worse for readability but sucks less in any other practical sense.-->
+## Who is this guide for? 
 
-***
+This guide is intended for PC users with a VR-ready setup and a legal copy of Skyrim VR on Steam. The instructions are written on the assumption that the user has run Steam VR at least once to configure their playspace and system to the user's liking. 
 
-Example: 
-<!-- Note in this case that no outside pipes are used yet the table is drawn correctly. This'll do for banging out text, but is probably worse for readability. -->
-Info type|Description
--|-:
-Concept|"What is this?"
-Task|"How do I do this?"
-Reference|Add'l info, such as table of ref. vals.
-
-***
-[Back to top](#top)
-
-### Heading 3
-From the [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet "Adam P's Markdown Cheatsheet"), we can learn a couple tools not yet presented in Jordan's lessons. 
-```python
-# We can use the syntax ``` followed by the name of a programming language (or nothing) to open a code block. 
-# If supported, our Markdown will have syntax highlighting matching the given language. 
-# We close this with another ``` after the code. 
-
-greeting = "Hello world!"
-print greeting
-
-testSum = 1 + 1 + 2 + 3 + 5 + 8 + 13
-print testSum
+# Requirements
 ```
-[Jump to footer?](#bottom)
+- link to Vortex download here
+- link to collection here
+```
 
-<!--Some LaTeX which GitHub can support via MathJax-->
-$$
-T_{n} = \frac{n(n+1)}{2}
-\\\\
-\sum_{k=0}^{\infty} x^k
-$$
+# Setup
 
-[Back to top](#top)
+# Common issues
 
-#### Heading 4
+## Compatibility
+- Texture and sound replacers for Skyrim Special Edition should largely be compatible with Skyrim VR
+- Quest mods are generally compatible
+- Patches 
+- Mods that affect combat may have features that are not applicable to VR, such as attack speed, which depends on animations that do not play while using VR controllers. 
 
-Sample text followed by two spaces!  
-[![YouTube link test](http://img.youtube.com/vi/Q6MemVxEquE/0.jpg)](http://www.youtube.com/watch/Q6MemVxEquE)
+## Troubleshooting
 
-Sample text followed by two newlines!
-
-[![YouTube link test](http://img.youtube.com/vi/Q6MemVxEquE/0.jpg)](http://www.youtube.com/watch/Q6MemVxEquE)
-
-[Back to top](#top)
-
-
-<a id="bottom"></a>
+# Further reading
