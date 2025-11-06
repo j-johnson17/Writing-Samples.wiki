@@ -29,10 +29,13 @@ This guide is intended for PC users with a VR-ready setup and a legal copy of Sk
 # Common issues
 
 ## Compatibility
+- Mods dependent on the official Anniversary Edition (AE) update, Creation (formerly "Creation Club (CC)") content, or the free update included in Skyrim Special Edition (SE) upon the Anniversary release (Survival Mode, ResourcePack.esl, Saints & Seducers, Rare Curios, Fishing) will may have issues if those files are missing. While there is a process for using files from a non-VR installation, it is not strictly supported by many mods and is outside the scope of this guide. 
 - Texture and sound replacers for Skyrim Special Edition should largely be compatible with Skyrim VR
 - Quest mods are generally compatible
-- Patches 
-- Mods that affect combat may have features that are not applicable to VR, such as attack speed, which depends on animations that do not play while using VR controllers. 
+- Patches
+  - The latest Unofficial Skyrim Special Edition Patch (USSEP) version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR. 
+  - Using an unsupported version of USSEP may cause incompatibilities with patches for other USSEP versions included in some mods. 
+- Mods that affect combat and perks may have features that are not applicable to VR, such as attack speed changes, which depends on animations that do not play while using VR controllers. 
 
 ## Troubleshooting
 
