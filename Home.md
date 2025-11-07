@@ -16,15 +16,20 @@ This guide is intended to help users unfamiliar with installation and setup of m
 
 ## Who is this guide for? 
 
-This guide is intended for PC users with a VR-ready setup and a legal copy of Skyrim VR on Steam. The instructions are written on the assumption that the user has run Steam VR at least once to configure their playspace and system to the user's liking. 
+This guide is **intended for PC users with a VR-ready setup and a legal copy of Skyrim VR on Steam**. Users should have the game installed and run Steam VR at least once to configure their playspace and system to the user's liking. 
 
 # Requirements
+- [Vortex](https://www.nexusmods.com/site/mods/1): mod manager used to download the mod collection
+  - NexusMods account: to download mods and use Vortex
 ```
-- link to Vortex download here
 - link to collection here
 ```
 
 # Setup
+1. Launch the unmodified Skyrim VR once
+2. Install Vortex and connect your NexusMods account when asked
+3. Download the collection
+   - Users without a Premium Nexus account will be asked to download each mod individually 
 
 # Common issues
 
