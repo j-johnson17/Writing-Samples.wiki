@@ -33,7 +33,7 @@ This guide is **intended for PC users with a VR-ready setup and a legal copy of 
 - Texture and sound replacers for Skyrim Special Edition should largely be compatible with Skyrim VR
 - Quest mods are generally compatible
 - Patches
-  - `restore lost mention of` The latest Unofficial Skyrim Special Edition Patch (USSEP) version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR. 
+  - `restore mention of USSEP's relevance to guide` The latest Unofficial Skyrim Special Edition Patch (USSEP) version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR. 
   - Using an unsupported version of USSEP may cause incompatibilities with patches for other USSEP versions included in some mods. 
 - Mods that affect combat and perks may have features that are not applicable to VR, such as attack speed changes, which depends on animations that do not play while using VR controllers. 
 
