@@ -1,12 +1,12 @@
 # Installation
-1. Install and launch Skyrim VR once without mods before proceeding. 
-2. Install Vortex and connect your NexusMods account when asked
+1. Install and launch Skyrim VR once without mods before proceeding
+2. Install Vortex and connect your Nexus Mods account when asked
 3. Download the collection
   - Users without a Premium Nexus account will be asked to download each mod individually
 
 ## Optional files
-- The latest Unofficial Skyrim Special Edition Patch (USSEP) version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR.
-  - Using an unsupported version of USSEP may cause incompatibilities with patches for other USSEP versions included in some mods.
+- The Unofficial Skyrim Special Edition Patch (USSEP) is a commonly used mod that fixes a large number of issues in the base game. However, the latest USSEP version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR and is included in the collection.
+  - Using an unsupported version of USSEP may cause incompatibilities with mods dependent on other USSEP versions.
 
 ## Additional mods
 
@@ -22,17 +22,23 @@
 
 # Configuration
 - Vortex: LOOT, overwrites
-1. In Vortex, click Open and select Game Folder.
-2. In the File Explorer that appears, copy the folder path.
-3. In Steam find the Games drop down at the top left of the screen. Select Add a Non-Steam Game to My Library from the drop down, then Browse in the window that appears.
-4. Paste the copied path into the File explorer
-5. Select sksevr_loader.exe and press OK
-6. Add selected programs
-7. In the Library page, right click on the sksevr_loader and navigate to Properties. Enable Include in VR Library.
+
+## Launching from SteamVR
+
+With the collection properly installed, the game can be played right away using the SKSEVR. However, doing so via Desktop shortcuts or Vortex can be cumbersome. Adding sksevr_loader.exe to the SteamVR Library will make this simpler and more convenient. 
+
+1. In Vortex, click *Open* and select *Game Folder*. 
+2. In the File Explorer that appears, copy the folder path. 
+3. In Steam find the *Games* drop down at the top left of the screen. Select *Add a Non-Steam Game to My Library* from the drop down, then *Browse* in the window that appears. 
+4. Paste the copied path into the File explorer. 
+5. Select "sksevr_loader.exe" and press *OK*. 
+6. *Add selected programs*. 
+7. In the Library page, right click on the *sksevr_loader* and navigate to *Properties*. Enable *Include in VR Library*. 
 
 # Common issues
 - Vortex used for other Skyrim SE/VR collections
 - No SKSEVR button in Vortex
+  - Dashboard, tools, add tool. Navigate to game folder and find "sksevr_loader.exe". 
 - CTD on opening or game says plugins missing (SKSEVR failed to load)
   - To avoid this, ensure Steam is running before launching the game from Vortex or launch from the SteamVR Library.
   - If Steam isn't running yet, launching the SKSE loader from Vortex will instead open Steam first and run the game without SKSE. In Skyrim VR, the game may or may not crash on startup.
