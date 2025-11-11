@@ -28,7 +28,7 @@ On the collection page, another mod with additional control bindings is linked f
 
 ## Launching from SteamVR
 
-With the collection properly installed, the game can be played right away using the SKSEVR. However, doing so via Desktop shortcuts or Vortex can be cumbersome. Adding sksevr_loader.exe to the SteamVR Library will make this simpler and more convenient. 
+With the collection properly installed, the game can be played right away using SKSEVR. However, doing so via Desktop shortcuts or Vortex can be cumbersome. Adding sksevr_loader.exe to the SteamVR Library will make this simpler and more convenient. 
 
 1. In Vortex, click *Open* and select *Game Folder*. 
 2. In the File Explorer that appears, copy the folder path. 
