@@ -11,7 +11,7 @@
 ## Additional mods
 
 ### Compatibility
-- Mods dependent on the official Anniversary Edition (AE) update, Creation (formerly "Creation Club (CC)") content, or the free update included in Skyrim Special Edition (SE) upon the Anniversary release (Survival Mode, ResourcePack.esl, Saints & Seducers, Rare Curios, Fishing) will may have issues if those files are missing. While there is a process for using files from a non-VR installation, it is not strictly supported by many mods and is outside the scope of this guide.
+- Mods dependent on official Creation content (formerly "Creation Club" or "CC"), including the Anniversary Edition (AE) upgrade or the free update included in Skyrim Special Edition (SE) upon the Anniversary release (Survival Mode, Saints & Seducers, Rare Curios, Fishing), will likely have issues if those files are missing. While there is a process for using files from a non-VR installation, it is not strictly supported by many mods and is outside the scope of this guide.
   - There is some confusion in the community regarding the AE/SE terminology. It is recommended to note the game version instead when setting up new mods unless a mod's instructions state otherwise.
     - 1.4.15: Skyrim VR latest version
     - 1.5.x: Skyrim SE versions before Anniversary Update
