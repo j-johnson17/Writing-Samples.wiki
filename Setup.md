@@ -10,15 +10,18 @@
 
 ## Additional mods
 
+On the collection page, another mod with additional control bindings is linked for users with specific VR headsets. They are not needed otherwise. 
+
 ### Compatibility
 - Mods dependent on official Creation content (formerly "Creation Club" or "CC"), including the Anniversary Edition (AE) upgrade or the free update included in Skyrim Special Edition (SE) upon the Anniversary release, will likely have issues in VR as those files were not added to an official VR release. While there is a process for using files from a non-VR installation, it is not strictly supported by many mods and is outside the scope of this guide.
   - There is some confusion in the community regarding the AE/SE terminology. It is recommended to note the game version instead when setting up new mods unless a mod's instructions state otherwise.
     - 1.4.15: Skyrim VR latest version
     - 1.5.x: Skyrim SE versions before Anniversary Update
     - 1.6.x: Skyrim SE versions after Anniversary Update, including the four free Creation plugins
-- Texture and sound replacers for Skyrim Special Edition are often compatible with Skyrim VR. 
+- Texture and sound replacers for Skyrim Special Edition are usually compatible with Skyrim VR. 
 - Quest mods are generally compatible, though quests which expect the player to interact with crafting interfaces (enchanting tables, alchemy labs, smithing) may have issues due to how Skyrim VR handles these interfaces. 
-- Mods that affect combat and perks may have features that are not applicable to VR, such as attack speed changes, which depends on animations that do not play while using VR controllers.
+  - Mods will often have VR patches to address this, either in their Files section or uploaded by another mod author as a separate mod. 
+- Mods that affect combat and perks may have features that are not applicable to VR, such as attack speed changes, which depends on animations that do not play while using VR controllers. These mods may still work but will lack said features. 
 
 # Configuration
 - Vortex: LOOT, overwrites
