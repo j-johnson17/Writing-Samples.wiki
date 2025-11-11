@@ -1,0 +1,4 @@
+- More details re: compat.
+- Links to patchers
+- Separate LOOT install? 
+- Wrye Bash for more complicated load orders? 
