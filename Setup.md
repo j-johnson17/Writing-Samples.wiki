@@ -16,8 +16,8 @@
     - 1.4.15: Skyrim VR latest version
     - 1.5.x: Skyrim SE versions before Anniversary Update
     - 1.6.x: Skyrim SE versions after Anniversary Update, including the four free Creation plugins
-- Texture and sound replacers for Skyrim Special Edition should largely be compatible with Skyrim VR
-- Quest mods are generally compatible 
+- Texture and sound replacers for Skyrim Special Edition are often compatible with Skyrim VR. 
+- Quest mods are generally compatible, though quests which expect the player to interact with crafting interfaces (enchanting tables, alchemy labs, smithing) may have issues due to how Skyrim VR handles these interfaces. 
 - Mods that affect combat and perks may have features that are not applicable to VR, such as attack speed changes, which depends on animations that do not play while using VR controllers.
 
 # Configuration
