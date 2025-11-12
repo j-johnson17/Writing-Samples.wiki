@@ -1,7 +1,7 @@
 # Table of Contents
 - [Introduction](https://github.com/j-johnson17/Writing-Samples/wiki)
 	- [Preface](https://github.com/j-johnson17/Writing-Samples/wiki#preface)
-		- [Who is this guide for](https://github.com/j-johnson17/Writing-Samples/wiki#who-is-this-guide-for)? 
+		- [Who is this guide for?](https://github.com/j-johnson17/Writing-Samples/wiki#who-is-this-guide-for) 
 	- [Requirements](https://github.com/j-johnson17/Writing-Samples/wiki#requirements)
 - [Setup](https://github.com/j-johnson17/Writing-Samples/wiki/Setup)
 	- [Installation](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#installation)
