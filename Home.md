@@ -14,4 +14,4 @@ These instructions are **meant for PC users with a VR-ready setup**. Users shoul
 - [Skyrim VR](https://store.steampowered.com/app/611670/The_Elder_Scrolls_V_Skyrim_VR/)
 - [Vortex](https://www.nexusmods.com/site/mods/1): mod manager used to download the mod collection
   - Nexus Mods account: to download mods and use Vortex
-- Mod collection `link to collection here`: includes script extender and various frameworks that other mods depend on
+- [Mod collection](https://www.nexusmods.com/games/skyrimspecialedition/collections/wq6cuu): includes script extender and various frameworks that other mods depend on
