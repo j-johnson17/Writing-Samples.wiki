@@ -8,7 +8,9 @@ If you will not be installing the Optional files in the collection, see the [ins
 
 ## Optional files
 - The Unofficial Skyrim Special Edition Patch (USSEP) is a commonly used mod that fixes many issues in the base game and is a common dependency for other popular mods. However, the latest USSEP version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR and is included in the collection.
-  - Using an unsupported version of USSEP may cause incompatibilities with mods dependent on other USSEP versions.
+
+> [!Note]
+> Using an unsupported version of USSEP may cause incompatibilities with mods dependent on other USSEP versions.
 
 ## Additional mods
 
