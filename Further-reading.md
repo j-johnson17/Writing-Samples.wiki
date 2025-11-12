@@ -14,3 +14,12 @@ ___
 
 ### LOOT
 The load order optimization tool (LOOT) is an invaluable program for mod users. While Vortex and other mod managers feature implementations of this tool, a separate LOOT install on your PC will have additional load order management features that may be of use. It may provide clearer indication of conflicts or link to mods' compatibility notes.
+
+## Common issues
+- Vortex used for other Skyrim SE/VR collections
+- No SKSEVR button in Vortex
+  - Dashboard, tools, add tool. Navigate to game folder and find "sksevr_loader.exe".
+- CTD on opening or game says plugins missing (SKSEVR failed to load)
+  - To avoid this, ensure Steam is running before launching the game from Vortex or launch from the SteamVR Library.
+  - If Steam isn't running yet, launching the SKSE loader from Vortex will instead open Steam first and run the game without SKSE. In Skyrim VR, the game may or may not crash on startup.
+
