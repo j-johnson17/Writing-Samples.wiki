@@ -19,7 +19,7 @@ On the collection page, another mod with additional control bindings is mentione
 If you wish to install mods before playing, be sure to Sort your load order in the Plugins tab of Vortex. 
 
 ### Conflicts
-If you install many mods, especially those which have conflicts or require patches, you will need to Manage file conflicts in Vortex. Mod files that load later in the order will have their changes applied last and not be overwritten by the conflicting mod. This is also referred to as a mod "winning" a conflict. 
+If you install many mods, especially those which require patches, you will need to Manage file conflicts in Vortex. Mod files that load later in the order will have their changes applied last and not be overwritten by the conflicting mod. This is also referred to as a mod "winning" a conflict. 
 - Patches must load after their dependencies to function
 - Check the mod pages of any conflicting mods for notes on resolving their load order conflicts
 
