@@ -13,8 +13,15 @@
 On the collection page, another mod with additional control bindings is mentioned for users with specific VR headsets. They are not needed otherwise. 
 - [VRIK bindings for Rift, Index, WMR headsets](https://www.nexusmods.com/skyrimspecialedition/mods/23416?tab=files&file_id=118293&nmm=1)
 
-# Configuration
-- Vortex: LOOT, overwrites
+## Configuration
+
+### Load order notes
+If you wish to install mods before playing, be sure to Sort your load order in the Plugins tab of Vortex. 
+
+### Conflicts
+If you install many mods, especially those which have conflicts or require patches, you will need to Manage file conflicts in Vortex. Mod files that load later in the order will have their changes applied last and not be overwritten by the conflicting mod. This is also referred to as a mod "winning" a conflict. 
+- Patches must load after their dependencies to function
+- Check the mod pages of any conflicting mods for notes on resolving their load order conflicts
 
 ## Launching from SteamVR
 
