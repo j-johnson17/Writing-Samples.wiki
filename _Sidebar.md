@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Introduction](https://github.com/j-johnson17/Writing-Samples/wiki/Introduction)
+1. [Introduction](https://github.com/j-johnson17/Writing-Samples/wiki)
 
 2. [Setup](https://github.com/j-johnson17/Writing-Samples/wiki/Setup)
 
