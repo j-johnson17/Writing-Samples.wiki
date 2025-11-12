@@ -1,8 +1,8 @@
 # Installation
 1. Install and launch Skyrim VR once without mods before proceeding
 2. Install Vortex and connect your Nexus Mods account when asked
-3. Download the collection
-  - Users without a Premium Nexus account will be asked to download each mod individually
+3. Download the [mod collection](https://www.nexusmods.com/games/skyrimspecialedition/collections/wq6cuu)
+    - Users without a Premium Nexus account will be asked to download each mod individually in Vortex
 
 ## Optional files
 - The Unofficial Skyrim Special Edition Patch (USSEP) is a commonly used mod that fixes many issues in the base game and is a common dependency for other popular mods. However, the latest USSEP version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR and is included in the collection.
