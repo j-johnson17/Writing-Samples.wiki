@@ -10,7 +10,8 @@
 
 ## Additional mods
 
-On the collection page, another mod with additional control bindings is linked for users with specific VR headsets. They are not needed otherwise. 
+On the collection page, another mod with additional control bindings is mentioned for users with specific VR headsets. They are not needed otherwise. 
+- [VRIK bindings for Rift, Index, WMR headsets](https://www.nexusmods.com/skyrimspecialedition/mods/23416?tab=files&file_id=118293&nmm=1)
 
 ### Compatibility
 - Mods dependent on official Creation content (formerly "Creation Club" or "CC"), including the Anniversary Edition (AE) upgrade or the free update included in Skyrim Special Edition (SE) upon the Anniversary release, will likely have issues in VR as those files were not added to an official VR release. While there is a process for using files from a non-VR installation, it is not strictly supported by many mods and is outside the scope of this guide.
