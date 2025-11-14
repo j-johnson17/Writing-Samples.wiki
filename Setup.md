@@ -3,7 +3,9 @@
 1. Install and launch Skyrim VR once without mods before proceeding
 2. Install Vortex and connect your Nexus Mods account when asked
 
-[![Official Beginner’s Guide to Modding with Vortex](http://img.youtube.com/vi/xwi6Rywkxeg/0.jpg)](http://www.youtube.com/watch?v=xwi6Rywkxeg)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=xwi6Rywkxeg
+" target="_blank"><img src="http://img.youtube.com/vi/xwi6Rywkxeg/0.jpg" 
+alt="Official Beginner’s Guide to Modding with Vortex" width="40%" border="10" /></a>
 
 3. Download the [mod collection](https://www.nexusmods.com/games/skyrimspecialedition/collections/wq6cuu)
     - Users without a Premium Nexus account will be asked to download each mod individually in Vortex
