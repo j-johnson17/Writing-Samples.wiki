@@ -1,12 +1,17 @@
 # Installation
+
 1. Install and launch Skyrim VR once without mods before proceeding
 2. Install Vortex and connect your Nexus Mods account when asked
+
+[![Official Beginner’s Guide to Modding with Vortex](http://img.youtube.com/vi/xwi6Rywkxeg/0.jpg)](http://www.youtube.com/watch?v=xwi6Rywkxeg&t=22s)
+
 3. Download the [mod collection](https://www.nexusmods.com/games/skyrimspecialedition/collections/wq6cuu)
     - Users without a Premium Nexus account will be asked to download each mod individually in Vortex
 
 If you will not be installing the Optional files in the collection, see the [instructions on launching via SteamVR](#launching-from-steamvr) next. 
 
 ## Optional files
+
 - The Unofficial Skyrim Special Edition Patch (USSEP) is a commonly used mod that fixes many issues in the base game and is a common dependency for other popular mods. However, the latest USSEP version to be compatible with Skyrim VR is several revisions out of date. A patch exists to make it possible to use USSEP with Skyrim VR and is included in the collection.
 
 > [!Note]
@@ -20,9 +25,11 @@ On the collection page, another mod with additional control bindings is mentione
 ## Configuration
 
 ### Load order notes
+
 If you wish to install mods before playing, be sure to Sort your load order in the Plugins tab of Vortex. 
 
 ### Conflicts
+
 If you install many mods, especially those which require patches, you will need to Manage file conflicts in Vortex. Mod files that load later in the order will have their changes applied last and not be overwritten by the conflicting mod. This is also referred to as a mod "winning" a conflict. 
 - Patches must load after their dependencies to function
 - Check the mod pages of any conflicting mods for notes on resolving their load order conflicts
