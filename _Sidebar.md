@@ -7,12 +7,12 @@
 
 ## [Setup](https://github.com/j-johnson17/Writing-Samples/wiki/Setup)
 - ### [Installation](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#installation)
-  - [Optional files](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#optional-files)
-  - [Additional mods](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#additional-mods)
 - ### [Configuration](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#configuration)
   - [Load order notes](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#load-order-notes)
   - [Conflicts](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#conflicts)
 - ### [Launching from SteamVR](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#conflicts)
+- ### [Optional files](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#optional-files)
+- ### [Additional mods](https://github.com/j-johnson17/Writing-Samples/wiki/Setup#additional-mods)
 
 ## [Further reading](https://github.com/j-johnson17/Writing-Samples/wiki/Further-reading)
 - ### [Compatibility](https://github.com/j-johnson17/Writing-Samples/wiki/Further-reading#compatibility)
