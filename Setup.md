@@ -1,6 +1,4 @@
-# Installation
-
-<!-- ## Quick start -->
+## Installation
 
 1. Launch Skyrim VR once without mods before proceeding
 2. [Install Vortex and connect your Nexus Mods account when asked](https://youtu.be/xwi6Rywkxeg?t=22) (Official Nexus Mods video guide)
