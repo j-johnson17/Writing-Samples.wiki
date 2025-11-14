@@ -22,8 +22,7 @@ If you will not be installing the Optional files in the collection, see the [ins
 
 ## Additional mods
 
-On the collection page, another mod with additional control bindings is mentioned for users with specific VR headsets. They are not needed otherwise. 
-- [VRIK bindings for Rift, Index, WMR headsets](https://www.nexusmods.com/skyrimspecialedition/mods/23416?tab=files&file_id=118293&nmm=1)
+On the collection page, another mod, [VRIK bindings for Rift, Index, WMR headsets](https://www.nexusmods.com/skyrimspecialedition/mods/23416?tab=files&file_id=118293&nmm=1), is mentioned for users with those VR headsets. They are not needed otherwise. 
 
 ## Configuration
 
